@@ -60,7 +60,7 @@ I'm a **Senior Software Test Engineer / Senior Quality Analyst** with **2.8+ yea
 | **Client** | Western Union |
 | **Organization** | LTI (LTIMindtree) |
 | **Domain** | Banking, Financial Services and Insurance (BFSI) / FinTech |
-| **Role** | Senior Quality Analyst / SDET (`5.5+ Years Experience`) |
+| **Role** | Senior Quality Analyst / SDET (`2.8+ Years Experience`) |
 | **Sprint Scope** | Australia (AU) & Canada (CA) Digital Money Transfer Releases |
 
 **Project Description**  
