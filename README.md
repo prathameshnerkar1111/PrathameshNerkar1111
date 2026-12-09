@@ -1,3 +1,4 @@
+```markdown
 # Hi, I'm Prathmesh 👋
 
 ### SDET | AI-Driven QA Engineering | Playwright & TypeScript | Functional & API Testing | BFSI & Retail
@@ -11,7 +12,7 @@ I'm a **Senior Software Test Engineer / Senior Quality Analyst** with **2.8+ yea
 - **AI-Driven & Agentic QA Engineering:** Designing LLM-powered QA workbenches using the **Gemini API** and structured prompt engineering to automate requirement extraction, BVA test data generation, Playwright/Postman script creation, root-cause defect triage, and Go/No-Go release reporting.
 - **UI & Cross-Browser Automation:** 2.8+ years of hands-on experience architecting and maintaining scalable E2E automation frameworks using **Playwright**, **TypeScript**, **Python**, and **BrowserStack** for cross-browser and device coverage.
 - **Functional & End-to-End Testing:** Validating business workflows, user journeys, role-based access controls, state transitions, and edge cases using **Equivalence Partitioning (EP)**, **Boundary Value Analysis (BVA)**, positive/negative test scenarios, exploratory testing, in-sprint testing, regression testing, and cross-module integration checks in **Agile** sprints.
-- **API Testing:**schema validation, idempotency verification, and CI/CD execution using **Postman**, **Newman CLI**, **Playwright (`APIRequestContext`)**, and **REST Assured**.
+- **API & Contract Validation:** Microservices testing, schema validation, idempotency verification, and CI/CD execution using **Postman**, **Newman CLI**, **Playwright (`APIRequestContext`)**, and **REST Assured**.
 - **Agile STLC, Documentation & Release Quality:** End-to-end quality ownership across **Functional, In-Sprint, Regression, and Smoke Testing**, IEEE 829 documentation, bi-directional RTM, log troubleshooting with **Splunk**, and defect lifecycle management using **Jira**, **Zephyr**, **TestRail**, **Confluence**, and **Excel**.
 
 ---
@@ -40,7 +41,6 @@ I'm a **Senior Software Test Engineer / Senior Quality Analyst** with **2.8+ yea
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Playwright APIRequestContext](https://img.shields.io/badge/Playwright_API-16A34A?style=for-the-badge&logo=playwright&logoColor=white)
 ![REST API Automation](https://img.shields.io/badge/REST_API_Automation-0F766E?style=for-the-badge&logo=postman&logoColor=white)
-![API Contract & Schema Testing](https://img.shields.io/badge/API_Contract_%26_Schema-1D4ED8?style=for-the-badge&logo=json&logoColor=white)
 ![BrowserStack](https://img.shields.io/badge/BrowserStack-F26522?style=for-the-badge&logo=browserstack&logoColor=white)
 
 **API Testing & Contract Validation**  
@@ -48,12 +48,12 @@ I'm a **Senior Software Test Engineer / Senior Quality Analyst** with **2.8+ yea
 ![Newman](https://img.shields.io/badge/Newman_CLI-EF5B25?style=for-the-badge&logo=postman&logoColor=white)
 ![REST Assured](https://img.shields.io/badge/REST_Assured-009639?style=for-the-badge&logo=java&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger_/_OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![JSON Schema](https://img.shields.io/badge/JSON_Schema-000000?style=for-the-badge&logo=json&logoColor=white)
 
 **CI/CD, Monitoring & Version Control**  
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![JSON Schema](https://img.shields.io/badge/JSON_Schema-000000?style=for-the-badge&logo=json&logoColor=white)
 
 **Test, Defect & Agile Management**  
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
@@ -81,7 +81,7 @@ Worked on Western Union's digital money transfer platform, enabling customers to
 
 **Roles & Responsibilities**
 - Analyzed business requirements, user stories, and acceptance criteria to identify automation candidates, functional testing scenarios, edge cases, and potential release risks.
-- Architected and maintained modular **Playwright & TypeScript** E2E automation scripts using the **Page Object Model (POM)** for Send Money journeys (SMO), authentication, receiver management journeys and End-user journeys.
+- Architected and maintained modular **Playwright & TypeScript** E2E automation scripts using the **Page Object Model (POM)** for Send Money journeys (SMO), authentication, receiver management, and end-user journeys, complemented by **Python** utilities for test data preparation and validation.
 - Prepared and executed comprehensive test scenarios and test cases covering functional, UI, negative, and end-to-end testing across web and mobile applications.
 - Tested **Send Money (SMO)** functionality, including currency selection, live exchange rate calculation, transfer fee calculation, promotional codes, and transaction estimation details.
 - Validated **My Receivers** and **Transfer History** features, including beneficiary management, search filters, sorting, chronological transaction ordering, and **Quick Resend** flows.
@@ -165,4 +165,70 @@ Worked on Western Union's digital money transfer platform, enabling customers to
     <td width="33%" valign="top">
       <a href="https://coursera.org/verify/7DSOUJ8047YX"><img src="https://img.shields.io/badge/Google_Cloud_%C3%97_Coursera-Sep_2026-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud Coursera" /></a><br>
       <strong>Introduction to Generative AI</strong><br>
-      <sub><a href="https://coursera.org/verify/7DSOUJ8047YX">Verify ID:
+      <sub><a href="https://coursera.org/verify/7DSOUJ8047YX">Verify ID: <code>7DSOUJ8047YX</code></a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/Pluralsight-Jul_2026-6366F1?style=flat-square" alt="Pluralsight" /><br>
+      <strong>Prompt Engineering for Improved Performance</strong><br>
+      <sub>LLM Optimization &amp; Prompting</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/Pluralsight-Jul_2026-6366F1?style=flat-square" alt="Pluralsight" /><br>
+      <strong>Prompt Engineering Best Practices</strong><br>
+      <sub>Structured Prompt Design</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/Pluralsight-Jul_2026-6366F1?style=flat-square" alt="Pluralsight" /><br>
+      <strong>Getting Started on Prompt Engineering</strong><br>
+      <sub>Generative AI Foundations</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/Pluralsight-Jul_2026-8B5CF6?style=flat-square" alt="Pluralsight" /><br>
+      <strong>(Generative AI Leader) Fundamentals of Gen AI</strong><br>
+      <sub>Enterprise GenAI Strategy</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/Pluralsight-Jul_2026-8B5CF6?style=for-the-badge" alt="Pluralsight" /><br>
+      <strong>Generative AI Foundations: Ethics &amp; Limitations</strong><br>
+      <sub>Responsible AI Governance</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/IIHT_Techademy-Nov_2024-334155?style=for-the-badge" alt="IIHT Techademy" /><br>
+      <strong>GenAI Advanced Technologies</strong><br>
+      <sub>Course &amp; Skill Completion</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/IIHT_Techademy-Oct_2024-334155?style=for-the-badge" alt="IIHT Techademy" /><br>
+      <strong>Gen AI Unveiled: Future of Intelligence</strong><br>
+      <sub>Skill Completion</sub>
+    </td>
+    <td width="33%" valign="top"></td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=prathameshnerkar1111&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathameshnerkar1111&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=prathameshnerkar1111&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+### 📫 Connect With Me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://prathameshnerkar1111.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathameshnerkar1111)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prathameshnerkar1111@gmail.com)
+
+```
