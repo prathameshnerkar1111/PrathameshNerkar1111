@@ -1,4 +1,3 @@
-```markdown
 # Hi, I'm Prathmesh 👋
 
 ### SDET | AI-Driven QA Engineering | Playwright & TypeScript | Functional & API Testing | BFSI & Retail
@@ -230,5 +229,3 @@ Worked on Western Union's digital money transfer platform, enabling customers to
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://prathameshnerkar1111.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathameshnerkar1111)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prathameshnerkar1111@gmail.com)
-
-```
