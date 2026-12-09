@@ -1,6 +1,6 @@
 # Hi, I'm Prathmesh 👋
 
-### Senior SDET | AI-Driven QA Engineering | Playwright & TypeScript | Functional & API Testing | BFSI & Retail
+### SDET | AI-Driven QA Engineering | Playwright & TypeScript | Functional & API Testing | BFSI & Retail
 
 I'm a **Senior Software Test Engineer / Senior Quality Analyst** with **2.8+ years of comprehensive QA experience** delivering reliable, high-quality software across **BFSI and Retail** platforms. I specialize in architecting scalable **Playwright & TypeScript** E2E frameworks, executing **Functional & REST API** validation, and building **AI-powered QA agents** that accelerate requirement analysis, test generation, defect triage, and release reporting across the full STLC.
 
