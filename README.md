@@ -93,6 +93,8 @@ Worked on Western Union's digital money transfer platform, enabling customers to
 **Tools & Technologies:** `Playwright` · `TypeScript` · `Python` · `Functional Testing` · `Postman` · `REST APIs` · `BrowserStack` · `Jira` · `TestRail` · `Zephyr` · `Splunk` · `Agile/Scrum`
 
 ---
+### 📌 Featured Projects
+
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
