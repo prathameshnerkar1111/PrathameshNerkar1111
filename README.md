@@ -94,16 +94,14 @@ Worked on Western Union's digital money transfer platform, enabling customers to
 
 ---
 
-### 📌 Featured Projects
-
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| [**QA Release Dashboard**](https://github.com/prathameshnerkar1111/qa-release-dashboard)<br>*( [Live Demo](https://prathameshnerkar1111.github.io/qa-release-dashboard/) )* | Zero-server, single-file QA management and release readiness workbench featuring an inline-editable 3-sheet tracker (Jira/Features, Test Cases, Bugs), live 5-tab `.xlsx` sync, automated `GO` / `AT RISK` / `NO-GO` quality gates, back-dated progress tracking with day-over-day deltas, a 10-report PDF/Excel/Git `.zip` Center, and a multi-provider AI QA Studio. | `HTML5/JS`, `Tailwind CSS`, `Chart.js`, `SheetJS`, `jsPDF`, `Gemini API` |
 | [**Full-Stack QA Agent Studio**](https://github.com/prathameshnerkar1111/full-stack-qa-agent-studio)<br>*( [Live Demo](https://prathameshnerkar1111.github.io/Full-Stack-QA-Agent-Studio-AI-Test-Engineering-Workbench/) )* | Modular 9-agent AI QA engineering workbench covering requirement analysis, BVA test data, Playwright UI/API script generation, Postman v2.1 collection export, defect root-cause triage, regression selection, and multi-tab Excel/RTM reporting. | `JavaScript`, `Gemini API`, `Playwright`, `Postman`, `SheetJS` |
 | [**FlipMart — E-Commerce QA Sandbox**](https://github.com/prathameshnerkar1111/flipmart-qa-sandbox)<br>*( [Live Demo](https://prathameshnerkar1111.github.io/flipmart-qa-sandbox/) )* | Retail UI & Playwright automation sandbox (120 products, Shadow DOM, isolated payment iframe, QA Chaos bar) backed by IEEE 829 / ISO 29119 QA documentation, bi-directional RTM, and 50 functional test cases. | `Playwright`, `TypeScript`, `HTML/JS`, `IEEE 829`, `GitHub Pages` |
 | [**NexaBank — Banking QA Lab**](https://github.com/prathameshnerkar1111/nexabank-qa-lab-v2)<br>*( [Live Demo](https://prathameshnerkar1111.github.io/nexabank-qa-lab/) )* | BFSI digital banking UI testing sandbox featuring role-based personas, INR transfer limit workflows, beneficiary IFSC validation, and complete functional STLC documentation. | `Playwright`, `TypeScript`, `HTML/JS`, `RTM`, `Excel` |
 | [**FlipMart API — E-Commerce REST Sandbox**](https://github.com/prathameshnerkar1111/flipmart-api-sandbox)<br>*( [Live Demo](https://prathameshnerkar1111.github.io/FlipMart-API-E-Commerce-REST-API-Testing-Sandbox-Swagger-Lab/) )* | Interactive 14-endpoint e-commerce REST API lab featuring JWT auth, stock-cap cart CRUD, promo coupons (`SAVE10`, `FLAT500`), idempotent orders, QA Chaos toggles (`429`/`500`/latency), and instant cURL/Playwright/Postman snippets. | `REST API`, `Postman`, `Playwright`, `JWT`, `HTML/JS` |
 | [**NexaBank API — Banking REST & Swagger Lab**](https://github.com/prathameshnerkar1111/nexabank-api-sandbox)<br>*( [Live Demo](https://prathameshnerkar1111.github.io/NexaAPI-REST-API-Testing-Sandbox-Swagger-Lab/) )* | BFSI REST API testing sandbox and Postman/Newman automation suite (45 functional API test cases, bi-directional RTM, and v2.1 collection) validating RBAC auth, INR daily limits, idempotency replay, IFSC regex, and chaos error contracts. | `Postman`, `Newman`, `Playwright`, `REST Assured`, `Swagger` |
-
 ---
 
 ### 🏆 Certifications & Continuous Learning
